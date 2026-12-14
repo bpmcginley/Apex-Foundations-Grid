@@ -1,10 +1,12 @@
 # Apex-Foundations & Apex-Grid
 
+[![DOI 10.5281/zenodo.25199523](https://zenodo.org/badge/DOI/10.5281/zenodo.25199523.svg)](https://doi.org/10.5281/zenodo.25199523)
+
 **What does it take to deliver 50 MW at the customer meter?** A generator exporting exactly 50 MW cannot cover line and transformer losses. Increasing plant capacity solved that problem on intact feeders. It left a second question open — can a single surviving feeder still meet demand?
 
-[Explore the results](docs/index.html) · [Methods](data/phase2b/METHODS.md) · [Engineering extensions](docs/HPC_SCALE_UP_GUIDE.md) · [Phase 3 falsification notes](docs/PHASE3_FALSIFICATION_NOTES.md) · [Citation](CITATION.cff)
+[Explore the results](https://bpmcginley.github.io/Apex-Foundations-Grid/) · [Methods](data/phase2b/METHODS.md) · [Engineering extensions](docs/HPC_SCALE_UP_GUIDE.md) · [Phase 3 falsification notes](docs/PHASE3_FALSIFICATION_NOTES.md) · [Citation](CITATION.cff)
 
-Download this release and open **docs/index.html** in a browser. The explorer works offline without a server. On GitHub, the HTML link opens the source.
+Download this release and open **docs/index.html** in a browser. The explorer works offline without a server. [View the explorer source](docs/index.html).
 
 ## What passed
 
@@ -40,6 +42,12 @@ Apex-Foundations explored generation, storage and backup architectures across Wa
 The Phase 2B replay uses **2020–2023** weather seen previously, 204 paired draws and 4 stress groups. Only the grid draws are fresh. The 53,856 four-year paths yield 215,424 annual records. Paired paths share weather and fault streams. They are not independent climate years.
 
 Each stress group must meet the target on mean energy and full-load hours, their one-sided 95% lower bounds, and at least 90% of seed-years. The target is 99.9% for the campus and 99% for cities. The separate price test flags a firm premium above $15/MWh versus the same plant at the fence. The 0 L/MWh continuous site water constraint is a model assumption. Construction and supply-chain water are outside it.
+
+## Cite the archived release
+
+McGinley, B. (2026). *Apex-Foundations & Apex-Grid: Modeling 50 MW delivery from plant to plug* (Version 1.1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25199523
+
+For the exact files cited above, use the [verified release ZIP](https://github.com/bpmcginley/Apex-Foundations-Grid/releases/download/v1.1.0/Apex_Foundations_Grid_v1.1.0_Public.zip). The live explorer includes subsequent presentation fixes.
 
 ## Reproduce the public checks
 
