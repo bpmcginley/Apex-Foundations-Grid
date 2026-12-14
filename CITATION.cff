@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: Please cite this version when using the models or results.
+title: 'Apex-Foundations & Apex-Grid: Modeling 50 MW delivery from plant to plug'
+authors:
+- family-names: McGinley
+  given-names: Bruce
+type: software
+version: 1.1.0
+license: MIT
+abstract: A fixed-cohort engineering study of plant export, distribution losses, fault
+  exposure and delivery costs. Includes Wave 8 and Apex-Grid results, public Phase
+  2B model functions, a synthetic smoke test, CSV reconciliation and an offline explorer.
+  Research scenarios only. Software under MIT. Project data and documentation also
+  available under CC BY 4.0.
+keywords:
+- energy systems
+- microgrids
+- distribution reliability
+- power systems economics
+- data centers

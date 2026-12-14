@@ -1,0 +1,20 @@
+{
+ "scope":"RESEARCH_ONLY", "production_search":"NO-GO","promotion":"HOLD","G19":"HOLD","G20":"HOLD",
+ "seeds":[96001,96204],"plant_seeds":[94001,94204],"years":[2020,2021,2022,2023],
+ "settlement_km":[5,25],"campus_km":[0.5,2,5],"contracts_MW":[50],"anchor":[0,0.25,0.5],
+ "wacc_pct":[7,8,12,15],"cost_cases":["base","high"],"dev_target":0.99,"campus_target":0.999,"penalty_threshold":15,
+ "years_finance":30,"contingency":0.15,"high_multiplier":1.5,"grid_fom":0.02,"D3_premium":0.10,
+ "D2_converter_eff":0.975,"D2_for":0.02,"D2_mttr":24,"D2_refresh_yr15":0.35,
+ "max_voltage_drop":0.05,"meter_count":50000,"clusters":500,"anchor_MW":25,
+ "source_tags":"[A] installed 2022 USD scenarios. [S] external comparators in METHODS.md and frozen Wave 8 plant bills.",
+ "installed_unit_USD":{"line_132":175000,"line_69":85000,"line_33":32000,"line_11":18000,"line_40dc":40000,"line_lv":9000,
+ "pole_132":18000,"pole_69":7500,"pole_33":2200,"pole_11":1500,"pole_40dc":2400,"pole_lv":650,
+ "sub_132":3500000,"bay":325000,"recloser":32000,"transformer":14500,"meter":40,"drop":85,
+ "converter_kW":165,"ups_interface":1250000,"anchor_sub":850000,"anchor_meter":3500},
+ "spacing_m":{"132":250,"69":160,"33":100,"11":80,"40dc":100,"lv":40},
+ "line_params_ohm_km_kA":{"132":[0.085,0.34,0.85],"69":[0.085,0.32,0.85],"33":[0.115,0.30,0.65],"11":[0.15,0.30,0.5],"40dc":[0.115,0,0.65],"lv":[0.32,0.08,0.25]},
+ "fault_per_km_year_mttr_h":{"132":[0.02,24],"69":[0.03,16],"33":[0.065,12],"11":[0.065,12],"40dc":[0.065,12],"lv":[0.065,8]},
+ "benchmark_seeds":4,"benchmark_grid_start":97001,"campus_beta":[0,0.05,0.10],
+ "preflight_years":[2014,2015,2016,2017,2018,2019],"preflight_plant_start":91001,
+ "cohort":{"pecos_texas|MIX|ultra15|T2|FIRM":214391,"niamey_niger|SAT|ultra15|T2|FIRM":838477,"niamey_niger|FIX|zero|T1|FIRM":844232,"jodhpur_india|MIX|ultra15|T2|FIRM":289579}
+}
